@@ -1,5 +1,6 @@
 ---
 layout: default
+title: "DICE paper"
 ---
 
 ### Disentangling User Interest and Conformity for Recommendation with Causal Embedding (DICE)

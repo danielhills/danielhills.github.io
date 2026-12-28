@@ -1,5 +1,6 @@
 ---
 layout: default
+title: "Survival analysis paper"
 ---
 
 # Survival Analysis Part I: Basic concepts and first analyses
@@ -18,7 +19,7 @@ A key concept to survival analysis is censorship, there are two main ones to men
 1. Right censorship - event hasn't happened before end of study (e.g. person still alive at end of cancer study)
 2. Left censorship - individual started before observation began (e.g. person had cancer before analysis started)
  
-![censorship](images/censorship.png)
+![censorship](/assets/images/censorship.png)
 
 In addition there is also inverval censored. This is a bit harder to draw, but essentially it is where individuals go in and out of observation.
 

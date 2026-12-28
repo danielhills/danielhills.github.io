@@ -1,8 +1,15 @@
+---
+layout: default
+title: Home
+---
+
 ### Hello 👋
 
-I'm Dan, a data scientist based in London. I'm currently working at Spotify alongside volunteering with the [London Cycling Campaign](https://lcc.org.uk/) to better identify dangerous junctions in London for cyclists & pedestrians. The rest of the time I'm riding my bike.
+I'm Dan, a data scientist based in London interested in how data, algorithms and visualisation can help build better infrastructure and more liveable cities.
 
-This website exists to store my writing, personal projects & other bits.
+I'm currently working at Trainline (previously Spotify, BBC & MoJ) alongside volunteering with the [London Cycling Campaign](https://lcc.org.uk/) to better identify dangerous junctions in London for cyclists & pedestrians.
+
+The rest of the time I'm riding my bike.
 
 **Contact / social** - [personal email](mailto:danieljahills@gmail.com) / [LCC email](mailto:djmapping@lcc.org.uk) / [github](https://github.com/danielhills) / [linkedin](https://www.linkedin.com/in/danieljahills/) / [strava](https://www.strava.com/athletes/1528997)
 

@@ -1,5 +1,6 @@
 ---
 layout: default
+title: "Common venv commands"
 ---
 
 # Common venv commands in Python
