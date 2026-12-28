@@ -1,0 +1,10 @@
+{% comment %} Overrides the theme's header, which hardcodes a "Life" link. {% endcomment %}
+<header>
+    <h2 class="title">{{ site.title }}</h2>
+    <nav>
+        <p>
+            <a href="{{ '/' | relative_url }}">Home</a>
+            <a href="{{ '/blog/' | relative_url }}">Blog</a>
+        </p>
+    </nav>
+</header>

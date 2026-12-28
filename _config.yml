@@ -1,7 +1,12 @@
-theme: jekyll-theme-minimal
+theme: jekyll-bear-theme
 title: Daniel Hills
-description: .
-logo: logo.png
-social_links: true
+description: Daniel Hills, a data scientist based in London
+url: "https://danielhills.github.io"
 
-github: 123
+permalink: /:year/:month/:day/:title:output_ext
+timezone: Europe/London
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - vendor
